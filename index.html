@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat untuk Yollanda ❤️</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 350px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+        .btn {
+            background-color: #ff4b2b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Surat buat Yollanda 💌</h2>
+    <p>Coba dibuka suratnya yaa 😁</p>
+    <button class="btn" onclick="bukaSurat()">Buka Surat</button>
+</div>
+
+<script>
+async function bukaSurat() {
+    await Swal.fire({
+        title: 'Alooo Yollanda! 😆',
+        text: 'Ada yang mau disampaikan nih...',
+        icon: 'info',
+        confirmButtonText: 'Lanjut'
+    });
+
+    await Swal.fire({
+        title: 'Kamu Tau Ga? 🤔',
+        html: `Ada <b>4 hal cantik</b> di dunia ini 🌍💖:<br><br>
+               1. Kupu-kupu 🦋<br>
+               2. Bulan 🌙<br>
+               3. Pelangi 🌈<br>
+               4. Bunga 🌸`,
+        confirmButtonText: 'Lanjut'
+    });
+
+    await Swal.fire({
+        title: 'Kenapa? 🤣',
+        text: 'Berharap ada kamu yaa di nomer-nomer ini? 😜',
+        confirmButtonText: 'Lanjut'
+    });
+
+    await Swal.fire({
+        title: 'Ga adaa! 😜',
+        html: `Soalnya...<br><br>
+               Kalo kamu itu <b>cantik, imut, gemesin, lucu, dan baik</b>.<br>
+               Pokoknya <i>you will always be my favorite person</i> 💖🥰✨`,
+        confirmButtonText: 'Tutup ❤️'
+    });
+}
+</script>
+
+</body>
+</html>
